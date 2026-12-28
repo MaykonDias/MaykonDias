@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Trabalhando com: Projetos de EDA e Machine Learning (Classificação/Regressão).<br><br>🌱 Atualmente aprendendo: Deep Learning, SQL Avançado e Storytelling com Dados.<br><br>🎯 Objetivo: Conquistar minha primeira vaga de Estagiário de Dados.</p>
+<p align="left"> Trabalhando com: Projetos de EDA e Machine Learning (Classificação/Regressão).<br> Atualmente aprendendo: Deep Learning, SQL Avançado e Storytelling com Dados.<br>Objetivo: Conquistar minha primeira vaga de Estagiário de Dados.</p>
 
 ###
 
